@@ -17,6 +17,6 @@ Le programme permet de créer des utilisateurs, ajouter des amis, publier des me
 - Menu simple  
 
 ## Auteurs
-Nom : Loujaïn Brahem, Youssef Boulaares, Farouk Tounakti  
+Nom : Loujaïn Brahem @loujaynbrahem, Youssef Boulaares @youssefboulaares, Farouk Tounakti  @farouktounakti
 Établissement: ENSI 
 Année : 2025/2026
